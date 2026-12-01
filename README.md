@@ -168,6 +168,7 @@ Hardware prototyping, sensor interfacing, Edge Impulse model development, IoT in
 
 **Ramaswamy B**
 
+4GE24EC407
 Electronics and Communication Engineering
 
 Government Engineering College, Chamarajanagara, Karnataka, India.
