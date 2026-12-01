@@ -190,4 +190,14 @@ Government Engineering College, Chamarajanagara, Karnataka, India.
 
 Developed as an academic project in the Department of Electronics and Communication Engineering, Government Engineering College, Chamarajanagara.
 
-Thank you for visiting EDGEGUARD-X!
+Copyright and Usage Restrictions
+
+Copyright © 2026 Ramaswamy B.
+
+All Rights Reserved.
+
+This project, including its original source code, documentation, and project design, is protected by applicable copyright laws.
+
+No permission is granted to copy, modify, redistribute, or commercially use this work without prior written permission from the copyright holder.
+
+Third-party libraries and tools remain subject to their respective licenses.
